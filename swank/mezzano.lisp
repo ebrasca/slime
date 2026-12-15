@@ -479,7 +479,7 @@
              (return value)))
        finally
          (let ((mb (make-mailbox :thread thread)))
-           (push (sys.int::make-weak-pointer thread mb) *mailboxes*)
+           (push (sys.int::make-weak-pointer thread :value mb) *mailboxes*)
            (return mb)))))
 
 (defimplementation send (thread message)
